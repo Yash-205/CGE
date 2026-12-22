@@ -2,6 +2,25 @@
 
 ---
 
+## 🦅 Bird's-Eye View *(Extended Course Master Map)*
+
+```mermaid
+flowchart TD
+  A["Corporate Governance\n(Foundations, Startups & Cases)"] --> M1["Module 1: Foundations\n4 Pillars: T-A-F-R\n4 Reasons: C-M-L-B\n8 Stakeholders: F-E-R-2S-3C"]
+  A --> M2["Module 2: 7 Theories\nAgency · Stewardship · Stakeholder\nResource Dep · Transaction Cost\nManagerial Hegemony · Political"]
+  A --> M3["Module 3: Board & Controls\nExec vs Indep Directors\n3 Committees: A-N-R\nDual Audit + Whistleblower"]
+  A --> M4["Module 4: Life Cycle\nEarly → Growth → Large Corp\nFamily Firms · RPTs & Tunnelling"]
+  A --> M5["Module 5: Compliance, ESG & Tech\nDisclosures: F-G-M\nE-S-G · AI/Cyber · Supply Chain"]
+  A --> M6["Case Studies\nStartups: BYJU'S · BluSmart\nScale: Ola Electric · Uber\nEnterprise: Boeing · VW · Tata"]
+```
+
+### Important Formulas & Rules
+* **Agency Cost Formula:** `Agency Costs = Monitoring Costs (audits, board fees) + Performance-Linked Incentives / Bonding Costs + Residual Loss`
+* **Cash Runway Formula:** `Runway (months) = Cash in Bank ÷ Monthly Net Burn` *(Red flag: burning cash blindly with very little runway left)*
+* **Core Mnemonics:** `T-A-F-R` (Pillars) · `C-M-L-B` (Why It Matters) · `F-E-R-2S-3C` (8 Stakeholders) · `A-N-R` (Committees) · `F-G-M` (Disclosures) · `E-S-G`
+
+---
+
 ## Mnemonics Sheet
 
 1. **The 4 Core Pillars of Governance:** **T-A-F-R**
@@ -488,3 +507,39 @@ Three new risk areas every modern board must supervise:
 * **Key Lesson:** Importance of clear succession planning, transparent board protocols, and balancing principal shareholder influence with independent board governance.
 
 ---
+
+## Worked Numerical Example (Agency Cost & Startup Runway Check)
+1. **Agency Cost Check (Large Firm):** If a company spends **₹1.0 cr/yr** on audits & board fees (**monitoring**) + **₹0.5 cr/yr** on performance-linked incentives (**bonding**) and still loses **₹2.0 cr/yr** to suboptimal executive perks (**residual loss**), `Total Agency Cost = ₹1.0 + ₹0.5 + ₹2.0 = ₹3.5 cr/yr`.
+2. **Startup Runway Check (Red Flag):** A startup holds **₹60 lakh** cash and burns **₹15 lakh/month** → `Runway = 60 ÷ 15 = 4 months` *(dangerously low — spending blindly without runway discipline is a classic startup failure sign).*
+
+---
+
+## Full-Coverage Check: 3 Questions & Answers
+
+#### Q1. Explain what Corporate Governance is, its 4 pillars (T-A-F-R), 4 benefits (C-M-L-B), the 8 stakeholders (F-E-R-2S-3C), and the main governance theories.
+**Answer:**
+* **Meaning:** System of rules, practices, and processes by which a company is **directed and controlled**, aligning all stakeholders.
+* **4 Pillars (T-A-F-R):** **T**ransparency (open disclosures), **A**ccountability (leaders answer for choices), **F**airness (equal treatment, protect small shareholders), **R**esponsibility (follow laws, care for workers & nature).
+* **4 Benefits (C-M-L-B):** **C**apital protection, **M**itigating big risks, **L**ong-term value, **B**uilding trust.
+* **8 Stakeholders (F-E-R-2S-3C):** Founders, Employees, Regulators, Shareholders, Suppliers, Customers, Creditors, Community.
+* **Theories:** **Agency** (owners ≠ managers → monitor & audit), **Stewardship** (managers are honest caretakers → empower), **Stakeholder** (duty to everyone touched), **Resource Dependency** (board bridges outside resources), **Transaction Cost** (internal rules beat market friction: bounded rationality & opportunism), **Managerial Hegemony** (CEO turns board into a rubber stamp), **Political** (power struggle requiring formal independence rules).
+
+#### Q2. Describe what makes a good Board of Directors, the 3 committees (A-N-R), the Dual-Line Audit system, and the 3 disclosure categories (F-G-M) plus ESG.
+**Answer:**
+* **Good Board (3 traits):** Independence · Diversity of skill · Separation of Board Chair (oversight) and CEO (execution).
+* **3 Committees (A-N-R):** **A**udit (books, accounting rules, external auditor) · **N**RC (boss pay, succession, director review) · **R**isk & Compliance (business, legal, cyber, safety dangers).
+* **Dual-Line Audit:** **Internal Audit** (in-house checks of daily work & safety) + **External Audit** (outside firm verifying public balance sheets), backed by a confidential **Whistleblower Policy**.
+* **Disclosures (F-G-M):** **F**inancial reports · **G**overnance details (pay, independence, RPTs) · **M**aterial events (instant alerts on lawsuits, defaults, top exits) — closes **information asymmetry**.
+* **ESG:** **E**nvironmental (pollution, carbon, energy), **S**ocial (worker safety, fair pay, human rights, diversity), **G**overnance (no bribes, fair taxes, independent board), plus modern board duties over **AI, data privacy, cyber, and supply chains**.
+
+#### Q3. Explain how governance changes across the corporate life cycle (startups → large firms → family conglomerates), and summarize the key lessons from BYJU'S, BluSmart, Ola Electric, Uber, Boeing, Volkswagen, and Tata Group.
+**Answer:**
+* **Life Cycle:** Early startups operate informally; growth stage adds VC seats, veto rights, and audits while guarding against **6 red flags** (vanity metrics, secret RPTs, blind cash burn, late vendor pay, zero checks on one founder, punishing whistleblowers). Large firms face **agency problems & short-termism**. Family groups face **RPTs/tunnelling, minority protection, dual power structures, and succession planning**.
+* **Case Lessons:**
+  * **BYJU'S:** Delayed filings, founder centralization, Deloitte exit → growth without discipline wipes out value.
+  * **BluSmart:** Opaque vehicle ownership, heavy debt & RPT vendors → asset-heavy startups need capital transparency.
+  * **Ola Electric:** Late supplier bills & rushed quality → IPO needs supply-chain and customer governance.
+  * **Uber:** Toxic culture & Greyball → unchecked founder dominance ruins culture & brings legal risk.
+  * **Boeing (737 MAX):** Profit over engineering/MCAS safety & silenced whistleblowers → boards must check technical risk.
+  * **Volkswagen:** Authoritarian top-down culture & defeat devices → cheating rules destroys the firm.
+  * **Tata Group (2016):** Dual power clash (Tata Trusts vs Board / Cyrus Mistry) → clear succession & board protocols are essential.
